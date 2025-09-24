@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Details</title>
+    <!-- Add this inside your <head> -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <link href="./batch-styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="data"></div>
+
+    <div class="record-buttons">
+      <div class="record-button">
+        <button onclick="location.href='./batch-purchase.html'">
+          Purchase
+        </button>
+      </div>
+      <div class="record-button">
+        <button onclick="location.href='./batch-expense.html'">Expense</button>
+      </div>
+      <div class="record-button">
+        <button onclick="location.href='./batch-loss.html'">Loss</button>
+      </div>
+    </div>
+
+    <script src="details.js"></script>
+    <script>
+      const token = localStorage.getItem("token");
+      const user = JSON.parse(localStorage.getItem("user"));
+      if (!token) {
+        window.location.href = "login.html";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense</title>
+    <link href="./batch-styles.css" rel="stylesheet" />
+    <!-- Add this inside your <head> -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  </head>
+  <body>
+    <button
+      class="fas fa-arrow-left"
+      onclick="window.location.href='details.html'"
+    >
+      <i class="fas fa-arrow-left"></i>Back
+    </button>
+    <button onclick="createExpense()">Create</button>
+    <div class="container" id="expense-container">
+      <form id="expenses-form">
+        <div id="expenses-fields">
+          <div>
+            <label for="expense-type">Type of Expense:</label>
+            <input
+              type="text"
+              id="expense-type"
+              placeholder="Enter expense type"
+              required
+            />
+          </div>
+          <div>
+            <label for="expense-cost">Cost:</label>
+            <input
+              type="number"
+              id="expense-cost"
+              placeholder="Enter cost"
+              required
+            />
+          </div>
+          <div>
+            <label for="expense-date">Date:</label>
+            <input type="date" id="expense-date" required />
+          </div>
+          <button type="submit">Save Expense</button>
+          <button onclick="closeExpenseForm()">Close</button>
+        </div>
+      </form>
+    </div>
+    <div id="expenses-data"></div>
+    <script src="./batch-expense.js"></script>
+    <script>
+      const token = localStorage.getItem("token");
+      const user = JSON.parse(localStorage.getItem("user"));
+      if (!token) {
+        window.location.href = "login.html";
+      }
+    </script>
+  </body>
+</html>
