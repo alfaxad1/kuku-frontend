@@ -8,7 +8,7 @@ let totalAgeInWeeks = 0;
 let ageInMonths = 0;
 
 document.addEventListener("DOMContentLoaded", function () {
-  const url = "http://localhost:9000";
+  const url = "http://91.99.63.98:9000";
   const id = localStorage.getItem("ID");
   console.log("id is: ", id);
   const details = document.getElementById("data");

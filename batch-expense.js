@@ -18,7 +18,7 @@ expenseContainer.addEventListener("click", (e) => {
 });
 
 const expensesForm = document.getElementById("expenses-form");
-const url = "http://localhost:9000";
+const url = "http://91.99.63.98:9000";
 const expensesData = document.getElementById("expenses-data");
 let currentPage = 0;
 const recordsPerPage = 10;

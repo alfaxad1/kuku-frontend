@@ -18,7 +18,7 @@ container.addEventListener("click", (e) => {
 });
 
 document.addEventListener("DOMContentLoaded", function () {
-  const url = "http://localhost:9000";
+  const url = "http://91.99.63.98:9000";
   const saleTypeSelect = document.getElementById("sale-type");
   const chickenSaleFields = document.getElementById("chicken-sale-fields");
   const eggsSaleFields = document.getElementById("eggs-sale-fields");

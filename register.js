@@ -6,7 +6,7 @@ document.addEventListener("submit", async function (event) {
   const password = document.getElementById("password").value;
   const role = document.getElementById("role").value.toLowerCase();
 
-  const url = "http://localhost:9000";
+  const url = "http://91.99.63.98:9000";
 
   fetch(`${url}/api/users/register`, {
     method: "POST",

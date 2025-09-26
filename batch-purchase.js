@@ -17,7 +17,7 @@ purchaseContainer.addEventListener("click", (e) => {
   }
 });
 
-const url = "http://localhost:9000";
+const url = "http://91.99.63.98:9000";
 const purchaseForm = document.getElementById("purchase-form");
 const purchasesData = document.getElementById("purchases-data");
 

@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-  const url = "http://localhost:9000";
+  const url = "http://91.99.63.98:9000";
 
   fetch(`${url}/api/profits`, {
     method: "GET",

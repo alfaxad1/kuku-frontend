@@ -17,7 +17,7 @@ container.addEventListener("click", (e) => {
   }
 });
 document.addEventListener("DOMContentLoaded", function () {
-  const url = "http://localhost:9000";
+  const url = "http://91.99.63.98:9000";
 
   const form = document.getElementById("chickenLoss-form");
   const lossData = document.getElementById("chickenLoss-data");

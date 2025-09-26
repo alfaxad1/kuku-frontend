@@ -1,4 +1,4 @@
-const url = "http://localhost:9000";
+const url = "http://91.99.63.98:9000";
 let totalChickenSold = 0;
 let totalChickenBought = 0;
 let totalChickenLoss = 0;

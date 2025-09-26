@@ -18,7 +18,7 @@ chickenLossContainer.addEventListener("click", (e) => {
 });
 const chickenLossForm = document.getElementById("chickenLoss-form");
 const lossData = document.getElementById("chickenLoss-data");
-const url = "http://localhost:9000";
+const url = "http://91.99.63.98:9000";
 let currentPage = 0;
 const recordsPerPage = 10;
 const sellerId = localStorage.getItem("ID");
